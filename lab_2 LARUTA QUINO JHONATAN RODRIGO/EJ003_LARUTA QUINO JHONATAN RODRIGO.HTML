@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html> 
+<head>
+    <title>
+        problema 3 LARUTA QUINO JHONATAN RODRIGO
+    </title>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="estilosEJ003_LARUTA QUINO JHONATAN RODRIGO.CSS" type="text/css">
+</head>
+<body>
+    <div class="banner">
+        <h1>Sistemas Emergentes</h1>
+        <p>Jhonatan Rodrigo Laruta Quino</p>
+    </div>
+    <div class="menu">
+        <button onclick="showInViewer('http://www.google.com')">GOOGLE</button>
+        <button onclick="showInViewer('http://www.yahoo.com')">YAHOO</button>
+        <button onclick="showInViewer('http://www.bing.com')">BING</button>
+        <button onclick="showInViewer('http://www.ask.com')">ASK</button>
+    </div>
+    <div class="content-area">
+        <iframe id="viewer"></iframe>
+    </div>
+
+    <script>
+        function showInViewer(url) {
+            const iframe = document.getElementById('viewer');
+            iframe.src = url;
+        }
+    </script>
+</body>
+</html>
